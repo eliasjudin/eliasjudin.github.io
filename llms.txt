@@ -4,13 +4,11 @@
 
 ## Core pages
 
-- [Homepage](https://eliasjudin.github.io/): Mathematics, papers and theses.
+- [Homepage](https://eliasjudin.github.io/): Very Lustre artwork and navigation.
+- [Mathematics](https://eliasjudin.github.io/mathematics/): Papers, theses, Lean formalizations, software and contact links.
 - [Writing](https://eliasjudin.github.io/blog/): Research articles and notes in category theory, algebra, topology, and formalized mathematics.
-- [Kourovka Notebook](https://eliasjudin.github.io/kourovka/): Joint preprint with Wouter van Doorn, Pietro Monticone, and Daniel Morrison, presenting solutions to eight group-theory problems with Lean formalizations.
-- [Formal proof](https://eliasjudin.github.io/formal-proof/): Lean formalizations, software and submission status.
 - [Curriculum Vitae](https://eliasjudin.github.io/cv/): Research, education, teaching, awards, and employment.
 - [Log](https://eliasjudin.github.io/log/): Research updates, seminar notes, reading notes, and project records.
-- [Contact](https://eliasjudin.github.io/contact/): Email and professional profile links.
 
 ## Research topics
 
