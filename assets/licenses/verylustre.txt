@@ -1,8 +1,10 @@
-Very Lustre legacy interface assets
-===================================
+Very Lustre
 
-The GIF sprites, backgrounds, and iconography located under
-`/verylustre/img/` originate from the legacy Very Lustre website by
-UBERMORGEN.COM. They are reproduced here solely to preserve the
-historical visual system while presenting Elias Judin's content. All
-trademarks and copyrights remain with their respective owners.
+The artwork on this site draws on Hilton Judin’s Very Lustre project,
+“Polysocial Diamonds”. UBERMORGEN.COM designed the original website.
+
+The sprites in /verylustre/img/ come from that site. The navigation GIFs
+adapt its lettering and animation for Elias Judin’s Mathematics, Writing
+and Log pages.
+
+All trademarks and copyrights remain with their respective owners.
